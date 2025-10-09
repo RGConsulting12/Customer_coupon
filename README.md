@@ -5,7 +5,7 @@
                       Berkeley ML/AI Professional Certificate
 ---
 
-PROJECT OVERVIEW
+PROJECT OVERVIEW   📓 [View the Jupyter Notebook](prompt.ipynb)
 ---
 
 This analysis investigates factors that influence whether drivers accept mobile
