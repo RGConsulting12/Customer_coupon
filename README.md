@@ -1,12 +1,12 @@
-================================================================================
+---
                     COUPON ACCEPTANCE ANALYSIS PROJECT
-================================================================================
+---
                 Assignment 5.1: Will the Customer Accept the Coupon?
                       Berkeley ML/AI Professional Certificate
-================================================================================
+---
 
 PROJECT OVERVIEW
-================================================================================
+---
 
 This analysis investigates factors that influence whether drivers accept mobile
 coupons delivered to their cell phones while driving. Using survey data from 
@@ -35,7 +35,7 @@ Analysis Focus: Bar coupons (2,017 observations)
 
 
 DATASET DESCRIPTION
-================================================================================
+---
 
 Coupon Types:
   - Bar
@@ -67,9 +67,9 @@ Key Variables:
     • Y: Acceptance (1 = accepted, 0 = rejected)
 
 
-================================================================================
+---
                             KEY FINDINGS
-================================================================================
+---
 
 OVERALL ACCEPTANCE RATES
 -------------------------
@@ -158,9 +158,9 @@ Geographic Considerations:
     centers, entertainment districts where young, social drivers are prevalent
 
 
-================================================================================
+---
                     ACTIONABLE ITEMS & RECOMMENDATIONS
-================================================================================
+---
 
 IMMEDIATE ACTIONS (High Priority)
 ----------------------------------
@@ -305,9 +305,9 @@ SUCCESS METRICS
     • Cross-coupon category adoption
 
 
-================================================================================
+---
                           TECHNICAL NOTES
-================================================================================
+---
 
 DATA CLEANING
 -------------
@@ -356,9 +356,9 @@ VISUALIZATIONS
     • Segmentation heatmaps
 
 
-================================================================================
+---
                         HOW TO USE THIS NOTEBOOK
-================================================================================
+---
 
 PREREQUISITES
 -------------
@@ -404,9 +404,9 @@ EXTENDING THE ANALYSIS
     • Geographic analysis (distance, direction factors)
 
 
-================================================================================
+---
                             PROJECT METADATA
-================================================================================
+---
 
 Author: [Your Name]
 Course: Berkeley ML/AI Professional Certificate - Module 5
@@ -419,9 +419,9 @@ For questions or collaboration: [Your Contact]
 GitHub Repository: [Your GitHub URL]
 
 
-================================================================================
+---
                               CHANGELOG
-================================================================================
+---
 
 Version 1.0 (Initial Analysis)
   • Data cleaning and exploration
@@ -437,7 +437,7 @@ Future Versions:
   • Create interactive dashboard
 
 
-================================================================================
+---
                             END OF README (enhanced with AI using OpenAI)
 ================================================================================
 
