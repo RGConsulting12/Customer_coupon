@@ -1,16 +1,53 @@
-# Jupyter notebook checkpoints
+# ====================================================
+#  Berkeley ML/AI Professional Certificate Standard
+#  Clean .gitignore for Jupyter + Python projects
+# ====================================================
+
+# --- Jupyter Notebook ---
 .ipynb_checkpoints/
+*.nbconvert.ipynb
+*.nbconvert.html
 
-# Python cache
+# --- Python bytecode / cache ---
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Environment files
+# --- Virtual environments ---
 .venv/
-.env/
+venv/
+env/
+ENV/
+*.env
+*.venv
 
-# OS files
+# --- OS-specific ---
 .DS_Store
+Thumbs.db
 
-# Miscellaneous
+# --- Logs / temporary files ---
 *.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- Data cache / intermediates (safe optional exclusion) ---
+*.csv~
+*.xlsx~
+*.zip
+*.tar
+*.gz
+
+# --- IDE and editor files ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Credentials / tokens ---
+*.pem
+*.key
+*.crt
+*.p12
+*.json
+*.token
